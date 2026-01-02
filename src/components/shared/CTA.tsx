@@ -13,7 +13,7 @@ export const CTA = () => {
                 </h2>
                 <p className="text-lg md:text-xl text-muted-foreground">
                     Join hundreds of businesses that have transformed their digital presence with Scalify Labs.
-                    Let's build something amazing together.
+                    Let&apos;s build something amazing together.
                 </p>
                 <div className="pt-4 flex flex-col sm:flex-row gap-4 justify-center">
                     <Link href="/contact">
